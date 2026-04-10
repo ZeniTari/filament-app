@@ -2,15 +2,7 @@
     "agents": [
         "copilot"
     ],
-    "guidelines": true,
     "herd_mcp": false,
     "mcp": true,
-    "packages": [
-        "filament/filament"
-    ],
-    "sail": false,
-    "skills": [
-        "pest-testing",
-        "tailwindcss-development"
-    ]
+    "sail": false
 }
